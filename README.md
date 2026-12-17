@@ -71,14 +71,14 @@ Electronics Engineering student at **Universidad del Istmo, Guatemala** — buil
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.dev/api/card?username=andregil003&theme=nightowl&border_radius=8&animation=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.dev/api/card?username=andregil003&theme=default&border_radius=8&animation=true" />
-    <img src="https://ghstats.dev/api/card?username=andregil003&theme=nightowl&border_radius=8&animation=true" alt="GitHub Stats" width="450" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=andregil003&theme=nightowl&border_radius=8&animation=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=andregil003&theme=default&border_radius=8&animation=true" />
+    <img src="https://github-stats-extended.vercel.app/api?username=andregil003&theme=nightowl&border_radius=8&animation=true" alt="GitHub Stats" width="450" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.dev/api/langs?username=andregil003&theme=nightowl&layout=donut&border_radius=8&animation=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.dev/api/langs?username=andregil003&theme=default&layout=donut&border_radius=8&animation=true" />
-    <img src="https://ghstats.dev/api/langs?username=andregil003&theme=nightowl&layout=donut&border_radius=8&animation=true" alt="Top Languages" width="450" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=andregil003&theme=nightowl&layout=donut&border_radius=8&animation=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=andregil003&theme=default&layout=donut&border_radius=8&animation=true" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=andregil003&theme=nightowl&layout=donut&border_radius=8&animation=true" alt="Top Languages" width="450" />
   </picture>
 </p>
 
